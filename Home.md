@@ -4,6 +4,7 @@ A Discord bot for pulling _Old School Runescape_ hiscores, generating useful lin
 
 * [Try the bot out](#try-the-bot-out)
 * [**How to use**](https://github.com/zedchance/blues_bot.py/wiki/Use)
+* [Commands](https://github.com/zedchance/blues_bot.py/wiki/Use#commands)
 * [Dependencies](https://github.com/zedchance/blues_bot.py/wiki/Dependencies)
 * [Contributing](#contributing)
 * [License](https://github.com/zedchance/blues_bot.py/blob/master/LICENSE)
