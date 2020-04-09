@@ -1,4 +1,3 @@
-# Links
 The bot can return useful URLs for an easy way to share/lookup a link. Some commands like `price` and `wiki` return more information than just a URL. These can be easily used to share information in your server. `!b help links` shows a list of available commands.  
 
 Command | Description
