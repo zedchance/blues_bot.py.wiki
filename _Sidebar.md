@@ -8,4 +8,4 @@
 * [Contributing](#contributing)
 * [License](https://github.com/zedchance/blues_bot.py/blob/master/LICENSE)
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/!blue_logo.png">
+[[screenshots/b.png]]
