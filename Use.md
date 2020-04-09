@@ -33,7 +33,7 @@ Each command starts with `!blue` or `!b`. Summon a list of the bots commands by 
 ## Help
 
 **`!b help`. The help command shows a list of all available commands.**
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/help_light.png" width="500">  
+[[screenshots/help_light.png|width=500px]]  
 You can call `!b help` with a command name after to show information on how to use each command. The important information from this command is the syntax of other commands. This also shows any alias a command might have. You can choose any name inside square brackets `[]`, and must add options in angle brackets `<>`. (The asterisk `*` indicates that you can have multiples words for the parameter. This is only shown on username to handle usernames with spaces.)  
 
 ### Example usage
@@ -42,13 +42,13 @@ You can call `!b help` with a command name after to show information on how to u
 !b help attack
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/help_att_light.png" width="350">
+[[screenshots/help_att_light.png|width=350px]]
 
 ```
 !b help tasks
 ```
 
-<img src="" width="">
+_screenshot_
 
 ## Levels
 
@@ -68,7 +68,7 @@ Levels | [`lvl`](#lvl) | shows all available level lookup commands
 
 The `lvl` command shows all the level related commands. This is simply a helper command to keep the main help menu from getting too cluttered. The usage shows how to call any of these command names.  
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/lvl_light.png" width="400">
+[[screenshots/lvl_light.png|width=400px]]
 
 #### Example usage
 
@@ -78,13 +78,13 @@ After you find the right level you want to look up, you can call the command lik
 !b attack bluetrane
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/att_command_light.png" width="250">
+[[screenshots/att_command_light.png|width=250px]]
 
 ```
 !b total zezima
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/total_zezima_light.png" width="250">
+[[screenshots/total_zezima_light.png|width=250px]]
 
 ---
 
@@ -112,7 +112,7 @@ The `kc` command retrieves hiscore data and shows all boss kill counts.
 !b kc bluetrane
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/kc_light.png" width="480">
+[[screenshots/kc_light.png|width=480px]]
 
 ---
 
@@ -130,7 +130,7 @@ The `99s` command retrieves hiscore data and displays all of a user's level 99s 
 !b 99s bluetrane
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/99s_light.png" width="200">
+[[screenshots/99s_light.png|width=200px]]
 
 ---
 
@@ -148,7 +148,7 @@ The `xp` command shows weekly activity for a user. This command retrieves both h
 !b xp bluetrane
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/xp_light.png" width="430">
+[[screenshots/xp_light.png|width=430px]]
 
 > This pulls data from [Crystal Math Labs](https://crystalmathlabs.com).
 
@@ -163,7 +163,7 @@ Scores | [`bounty`](#bounty) | shows bounty hunter score and rank
 | | [`lms`](#lms) | shows LMS scores and rank
 | | [`clues`](#clues) | shows clue scrolls for a user
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/scores_light.png" width="350">
+[[screenshots/scores_light.png"|width=350px]]
 
 ---
 
@@ -201,7 +201,7 @@ The `clues` command retrieves hiscore data for a user and displays clue scrolls.
 !b clues bluetrane
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/clues_light.png" width="450">
+[[screenshots/clues_light.png|width=450px]]
 
 ---
 
@@ -215,7 +215,7 @@ Calculators | [`tasks`](#tasks) | Calculates estimated slayer tasks remaining
 | | [`zeah`](#zeah) | Blood and Soul runecrafting calculator
 | | [`rooftop`](#rooftop) | Rooftop agility course calculator
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/calculators_light.png" width="400">
+[[screenshots/calculators_light.png|width=400px]]
 
 ---
 
@@ -251,7 +251,7 @@ The `wines` command retrieves hiscore data for a user and displays relevent info
 !b wines zezima
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/wines_light.png" width="320">
+[[screenshots/wines_light.png|width=320px]]
 
 ---
 
@@ -287,7 +287,7 @@ The `rooftop` command retrieves hiscore data for a user and displays rooftop agi
 !b rooftop bluetrane
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/rooftop_light.png" width="450">
+[[screenshots/rooftop_light.png|width=450px]]
 
 ---
 
@@ -301,7 +301,7 @@ Links | [`hiscore`](#hiscore) | Links to hisore page for a user
 | | [`price`](#price) | Responds with information about an item from the Grand Exchange 
 | | [`rsbuddy`](#rsbuddy) | Links to the RSBuddy page of a search
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/links_light.png" width="550">
+[[screenshots/links_light.png|width=550px]]
 
 ---
 
@@ -359,7 +359,7 @@ The `price` command retrieves information from the Grand Exchange website. This 
 !b price trident
 ```
 
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/ge_light_graph.png" width="500">
+[[screenshots/ge_light_graph.png|width=500px]]
 
 ---
 
