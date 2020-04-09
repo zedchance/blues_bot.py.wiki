@@ -1,8 +1,11 @@
 # How to summon the bot
 
-Each command starts with `!blue` or `!b`. Summon a list of the bots commands by typing `!blue help`.  
-* `!blue help [command]` to see how to use the command  
-* `!blue help [Category]` to see a description of the category  
+Each command starts with `!blue` or `!b`. Summon a list of the bots commands by typing `!blue help`. Read more about the [help](#help) command.
+
+* `!blue help [command]` to see how to use the command
+* `!blue help [category]` to see a description of the category
+
+As long as you are in a channel that the bot is also in, you will be able to summon the bot. The bot scans messages and looks for the `!b` prefix. After the `!b` you put the command name (or alias) and then any additional parameters. Use the table below to look up specific commands and their syntax.
 
 # Commands
 
