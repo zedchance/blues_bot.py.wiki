@@ -12,6 +12,8 @@ Category | Command | Description
 | | [`wiki`](https://github.com/zedchance/blues_bot.py/wiki/Links#wiki) | Links to wiki page for a search
 | | [`price`](https://github.com/zedchance/blues_bot.py/wiki/Links#price) | Responds with information about an item from the Grand Exchange 
 | | [`rsbuddy`](https://github.com/zedchance/blues_bot.py/wiki/Links#rsbuddy) | Links to the RSBuddy page of a search
+| | [`news`](https://github.com/zedchance/blues_bot.py/wiki/Links#news) | Displays latest news from OSRS site
+| | [`monster`](https://github.com/zedchance/blues_bot.py/wiki/Links#monster) | Displays monster info
 [Levels](https://github.com/zedchance/blues_bot.py/wiki/Levels) | [`lvl`](https://github.com/zedchance/blues_bot.py/wiki/Levels#lvl) | shows all available level lookup commands
 | | [`combat`](https://github.com/zedchance/blues_bot.py/wiki/Levels#combat) | shows combat level
 | | [`kc`](https://github.com/zedchance/blues_bot.py/wiki/Levels#kc) | shows boss kill counts
