@@ -26,6 +26,8 @@ Category | Command | Description
 | | [`wines`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#wines) | Calculates wines needed to level 99
 | | [`zeah`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#zeah) | Blood and Soul runecrafting calculator
 | | [`rooftop`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#rooftop) | Rooftop agility course calculator
+| | [`wintertodt`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#wintertodt) | Wintertodt firemaking calculator
+| | [`alch`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#alch) | High alchemy magic calculator
 [Scores](https://github.com/zedchance/blues_bot.py/wiki/Scores) | [`bounty`](https://github.com/zedchance/blues_bot.py/wiki/Scores#bounty) | Shows bounty hunter score and rank
 | | [`lms`](https://github.com/zedchance/blues_bot.py/wiki/Scores#lms) | Shows LMS scores and rank
 | | [`clues`](https://github.com/zedchance/blues_bot.py/wiki/Scores#clues) | Shows clue scrolls for a user
