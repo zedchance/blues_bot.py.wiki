@@ -17,18 +17,18 @@ Category | Command | Description
 | | [`rsbuddy`](https://github.com/zedchance/blues_bot.py/wiki/Links#rsbuddy) | Links to the RSBuddy page of a search
 | | [`news`](https://github.com/zedchance/blues_bot.py/wiki/Links#news) | Displays latest news from OSRS site
 | | [`monster`](https://github.com/zedchance/blues_bot.py/wiki/Links#monster) | Displays monster info
-[Levels](https://github.com/zedchance/blues_bot.py/wiki/Levels) | [`lvl`](https://github.com/zedchance/blues_bot.py/wiki/Levels#lvl) | shows all available level lookup commands
-| | [`combat`](https://github.com/zedchance/blues_bot.py/wiki/Levels#combat) | shows combat level
-| | [`kc`](https://github.com/zedchance/blues_bot.py/wiki/Levels#kc) | shows boss kill counts
-| | [`99s`](https://github.com/zedchance/blues_bot.py/wiki/Levels#99s) | shows level 99s
-| | [`xp`](https://github.com/zedchance/blues_bot.py/wiki/Levels#xp) | shows weekly activity
+[Levels](https://github.com/zedchance/blues_bot.py/wiki/Levels) | [`lvl`](https://github.com/zedchance/blues_bot.py/wiki/Levels#lvl) | Shows all available level lookup commands
+| | [`combat`](https://github.com/zedchance/blues_bot.py/wiki/Levels#combat) | Shows combat level
+| | [`kc`](https://github.com/zedchance/blues_bot.py/wiki/Levels#kc) | Shows boss kill counts
+| | [`99s`](https://github.com/zedchance/blues_bot.py/wiki/Levels#99s) | Shows level 99s
+| | [`xp`](https://github.com/zedchance/blues_bot.py/wiki/Levels#xp) | Shows weekly activity
 [Calculators](https://github.com/zedchance/blues_bot.py/wiki/Calculators) | [`tasks`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#tasks) | Calculates estimated slayer tasks remaining
 | | [`wines`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#wines) | Calculates wines needed to level 99
 | | [`zeah`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#zeah) | Blood and Soul runecrafting calculator
 | | [`rooftop`](https://github.com/zedchance/blues_bot.py/wiki/Calculators#rooftop) | Rooftop agility course calculator
-[Scores](https://github.com/zedchance/blues_bot.py/wiki/Scores) | [`bounty`](https://github.com/zedchance/blues_bot.py/wiki/Scores#bounty) | shows bounty hunter score and rank
-| | [`lms`](https://github.com/zedchance/blues_bot.py/wiki/Scores#lms) | shows LMS scores and rank
-| | [`clues`](https://github.com/zedchance/blues_bot.py/wiki/Scores#clues) | shows clue scrolls for a user
+[Scores](https://github.com/zedchance/blues_bot.py/wiki/Scores) | [`bounty`](https://github.com/zedchance/blues_bot.py/wiki/Scores#bounty) | Shows bounty hunter score and rank
+| | [`lms`](https://github.com/zedchance/blues_bot.py/wiki/Scores#lms) | Shows LMS scores and rank
+| | [`clues`](https://github.com/zedchance/blues_bot.py/wiki/Scores#clues) | Shows clue scrolls for a user
 
 ## Help
 
