@@ -48,7 +48,7 @@ You can call `!b help` with a command name after to show information on how to u
 !b help tasks
 ```
 
-_screenshot_
+_screenshot needed_
 
 ## Levels
 
@@ -233,7 +233,7 @@ The `tasks` command shows rough Slayer calculations based on your current Slayer
 !b tasks call
 ```
 
-_screenshot_
+_screenshot needed_
 
 ---
 
@@ -269,7 +269,7 @@ The `zeah` command retrieves hiscore data for a user and displays relevent Zeah 
 !b zeah call
 ```
 
-_screenshot_
+_screenshot needed_
 
 ---
 
@@ -341,7 +341,7 @@ The `wiki` command returns a short description of an item along with an image if
 !b wiki call
 ```
 
-_screenshot_
+_screenshot needed_
 
 ---
 
