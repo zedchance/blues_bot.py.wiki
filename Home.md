@@ -1,5 +1,3 @@
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/!blue_logo.png" align=right>
-
 # !blue
 
 A Discord bot for pulling _Old School Runescape_ hiscores, generating useful links, and common calculators. The bot is written in Python using the [discord.py](https://github.com/Rapptz/discord.py) library.
