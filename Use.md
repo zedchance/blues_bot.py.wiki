@@ -373,10 +373,14 @@ The `rsbuddy` command returns a URL to the RSBuddy page for an item.
 #### Example usage
 
 ```
-!b rsbuddy call
+!b rsbuddy rune plate
 ```
 
-_screenshot_
+Returns
+
+```
+https://rsbuddy.com/exchange?search=rune+plate
+```
 
 ---
 
