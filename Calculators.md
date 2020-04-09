@@ -1,11 +1,11 @@
 The bot contains some common helper calculators. These are mainly calculators that have been added because I myself needed them at the time. Most of them pull hiscore data and then use commmon calculations to display results. `!b help calculators` can be used to see all available calculators with short descriptions.
 
-Category | Command | Description
---- | --- | ---
-Calculators | [`tasks`](#tasks) | Calculates estimated slayer tasks remaining
-| | [`wines`](#wines) | Calculates wines needed to level 99
-| | [`zeah`](#zeah) | Blood and Soul runecrafting calculator
-| | [`rooftop`](#rooftop) | Rooftop agility course calculator
+Command | Description
+--- | ---
+[`tasks`](#tasks) | Calculates estimated slayer tasks remaining
+[`wines`](#wines) | Calculates wines needed to level 99
+[`zeah`](#zeah) | Blood and Soul runecrafting calculator
+[`rooftop`](#rooftop) | Rooftop agility course calculator
 
 [[screenshots/calculators_light.png|width=400px]]
 
