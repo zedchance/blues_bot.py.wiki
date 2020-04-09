@@ -6,6 +6,8 @@ Command | Description
 [`wines`](#wines) | Calculates wines needed to level 99
 [`zeah`](#zeah) | Blood and Soul runecrafting calculator
 [`rooftop`](#rooftop) | Rooftop agility course calculator
+[`wintertodt`](#wintertodt) | Wintertodt firemaking calculator
+[`alch`](#alch) | High alchemy magic calculator
 
 [[screenshots/calculators_light.png|width=400px]]
 
