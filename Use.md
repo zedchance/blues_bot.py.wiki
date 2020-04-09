@@ -8,26 +8,30 @@ Each command starts with `!blue` or `!b`. Summon a list of the bots commands by 
 
 * [Help](#help)
   * [Example usage](#example-usage)
+* [Links](#links)
+  * [**`hiscore`**](#hiscore)
+  * [**`wiki`**](#wiki)
+  * [**`price`**](#price)
+  * [**`rsbuddy`**](#rsbuddy)
+  * [**`news`**](#news)
+  * [**`monster`**](#monster)
 * [Levels](#levels)
   * [**`lvl`**](#lvl)
   * [**`combat`**](#combat)
   * [**`kc`**](#kc)
   * [**`99s`**](#99s)
   * [**`xp`**](#xp)
-* [Scores](#scores)
-  * [**`bounty`**](#bounty)
-  * [**`lms`**](#lms)
-  * [**`clues`**](#clues)
 * [Calculators](#calculators)
   * [**`tasks`**](#tasks)
   * [**`wines`**](#wines)
   * [**`zeah`**](#zeah)
   * [**`rooftop`**](#rooftop)
-* [Links](#links)
-  * [**`hiscore`**](#hiscore)
-  * [**`wiki`**](#wiki)
-  * [**`price`**](#price)
-  * [**`rsbuddy`**](#rsbuddy)
+  * [**`wintertodt`**](#wintertodt)
+  * [**`alch`**](#alch)
+* [Scores](#scores)
+  * [**`bounty`**](#bounty)
+  * [**`lms`**](#lms)
+  * [**`clues`**](#clues)
 * [Other commands](#other-commands)
 
 ## Help
@@ -49,6 +53,136 @@ You can call `!b help` with a command name after to show information on how to u
 ```
 
 _screenshot needed_
+
+## Links
+The bot can return useful URLs for an easy way to share/lookup a link. `!b help links` shows a list of available commands.  
+
+Category | Command | Description
+--- | --- | ---
+Links | [`hiscore`](#hiscore) | Links to hisore page for a user
+| | [`wiki`](#wiki) | Links to wiki page for a search
+| | [`price`](#price) | Responds with information about an item from the Grand Exchange 
+| | [`rsbuddy`](#rsbuddy) | Links to the RSBuddy page of a search
+
+[[screenshots/links_light.png|width=550px]]
+
+---
+
+### **`hiscore`**
+
+The `hiscore` command simply returns a URL to the user's hiscore page. This is a helper command to easily send a link to a users hiscore.
+
+#### Syntax
+
+`!b [hiscore|hiscores|-h] <*username>`
+
+#### Example usage
+
+```
+!b hiscore bluetrane
+```
+
+This returns:
+
+```
+https://secure.runescape.com/m=hiscore_oldschool/hiscorepersonal.ws?user1=bluetrane
+```
+
+---
+
+### **`wiki`**
+
+The `wiki` command returns a short description of an item along with an image if available and a URL to the page. 
+
+#### Syntax
+
+`!b [wiki|-w] <*search_description>`
+
+#### Example usage
+
+```
+!b wiki call
+```
+
+_screenshot needed_
+
+---
+
+### **`price`**
+
+The `price` command retrieves information from the Grand Exchange website. This information includes the current price, price trend, and change over last 30/90/180 days. The last 180 days of price data is graphed. The footer includes high alch price, buy limit, and whether or not the item is members.
+
+#### Syntax
+
+`!b [price|-g|ge] <*search_description>`
+
+#### Example usage
+
+```
+!b price trident
+```
+
+[[screenshots/ge_light_graph.png|width=500px]]
+
+---
+
+### **`rsbuddy`**
+
+The `rsbuddy` command returns a URL to the RSBuddy page for an item.
+
+#### Syntax
+
+`!b [rsbuddy|-rsb] <*search_description>`
+
+#### Example usage
+
+```
+!b rsbuddy rune plate
+```
+
+Returns
+
+```
+https://rsbuddy.com/exchange?search=rune+plate
+```
+
+---
+
+### **`news`**
+
+The `news` command pulls the latest story from the _Old School Runescape_ news page. It displays a paragraph or two of the latest story, along with a link to read more and an image (if available). It also shows small blurbs of the prior 3 stories to that along with their category.
+
+#### Syntax
+
+`!b [news|latest]`
+
+#### Example usage
+
+```
+!b news
+```
+
+_screenshot needed_
+
+---
+
+### **`monster`**
+
+The `monster` command pulls information about a monster and displays it. The command shows a short description, an image (if available), and a link to the wiki.
+
+#### Syntax
+
+`!b [monster|qs] <*monster>`
+
+#### Example usage
+
+```
+!b monster goblin
+```
+
+_screenshot needed_
+
+---
 
 ## Levels
 
@@ -154,57 +288,6 @@ The `xp` command shows weekly activity for a user. This command retrieves both h
 
 ---
 
-## Scores
-`!b help scores` shows a list of the commands available  
-
-Category | Command | Description
---- | --- | ---
-Scores | [`bounty`](#bounty) | shows bounty hunter score and rank
-| | [`lms`](#lms) | shows LMS scores and rank
-| | [`clues`](#clues) | shows clue scrolls for a user
-
-[[screenshots/scores_light.png"|width=350px]]
-
----
-
-### **`bounty`**
-
-The `bounty` command retrieves hiscore data for a user and displays Bounty Hunter scores and rank.
-
-#### Syntax
-
-`!b [bounty|bh] <*username>`
-
----
-
-### **`lms`**
-
-The `lms` command retrieves hiscore data for a user and displays Last Man Standing score and rank.
-
-#### Syntax
-
-`!b lms <*username>`
-
----
-
-### **`clues`**
-
-The `clues` command retrieves hiscore data for a user and displays clue scrolls.
-
-#### Syntax
-
-`!b [clues|clue|scrolls] <*username>`
-
-#### Example usage
-
-```
-!b clues bluetrane
-```
-
-[[screenshots/clues_light.png|width=450px]]
-
----
-
 ## Calculators
 `!b help calculators` can be used to see all available calculators with short descriptions.
 
@@ -291,97 +374,90 @@ The `rooftop` command retrieves hiscore data for a user and displays rooftop agi
 
 ---
 
-## Links
-The bot can return useful URLs for an easy way to share/lookup a link. `!b help links` shows a list of available commands.  
+### **`wintertodt`**
 
-Category | Command | Description
---- | --- | ---
-Links | [`hiscore`](#hiscore) | Links to hisore page for a user
-| | [`wiki`](#wiki) | Links to wiki page for a search
-| | [`price`](#price) | Responds with information about an item from the Grand Exchange 
-| | [`rsbuddy`](#rsbuddy) | Links to the RSBuddy page of a search
-
-[[screenshots/links_light.png|width=550px]]
-
----
-
-### **`hiscore`**
-
-The `hiscore` command simply returns a URL to the user's hiscore page. This is a helper command to easily send a link to a users hiscore.
+The `wintertodt` command retrieves hiscore information for a user and displays relevent Wintertodt firemaking information. It includes average XP per kill, kills to level up, and kills to level 99.
 
 #### Syntax
 
-`!b [hiscore|hiscores|-h] <*username>`
+`!b [wintertodt|wt] <*username>`
 
 #### Example usage
 
 ```
-!b hiscore bluetrane
-```
-
-This returns:
-
-```
-https://secure.runescape.com/m=hiscore_oldschool/hiscorepersonal.ws?user1=bluetrane
-```
-
----
-
-### **`wiki`**
-
-The `wiki` command returns a short description of an item along with an image if available and a URL to the page. 
-
-#### Syntax
-
-`!b [wiki|-w] <*search_description>`
-
-#### Example usage
-
-```
-!b wiki call
+!b wt bluetrane
 ```
 
 _screenshot needed_
 
 ---
 
-### **`price`**
+### **`alch`**
 
-The `price` command retrieves information from the Grand Exchange website. This information includes the current price, price trend, and change over last 30/90/180 days. The last 180 days of price data is graphed. The footer includes high alch price, buy limit, and whether or not the item is members.
+The `alch` command retrieves hiscore information for a user and displays relevent high alchemy magic training info. This includes number of Nature runes until level up, with approximate cost and time. If the user is already level 99 it will show info until next "virtual" level.
 
 #### Syntax
 
-`!b [price|-g|ge] <*search_description>`
+`!b [alch|ha] <*username>`
 
 #### Example usage
 
 ```
-!b price trident
+!b alch bluetrane
 ```
 
-[[screenshots/ge_light_graph.png|width=500px]]
+_screenshot needed_
 
 ---
 
-### **`rsbuddy`**
+## Scores
+`!b help scores` shows a list of the commands available  
 
-The `rsbuddy` command returns a URL to the RSBuddy page for an item.
+Category | Command | Description
+--- | --- | ---
+Scores | [`bounty`](#bounty) | shows bounty hunter score and rank
+| | [`lms`](#lms) | shows LMS scores and rank
+| | [`clues`](#clues) | shows clue scrolls for a user
+
+[[screenshots/scores_light.png"|width=350px]]
+
+---
+
+### **`bounty`**
+
+The `bounty` command retrieves hiscore data for a user and displays Bounty Hunter scores and rank.
 
 #### Syntax
 
-`!b [rsbuddy|-rsb] <*search_description>`
+`!b [bounty|bh] <*username>`
+
+---
+
+### **`lms`**
+
+The `lms` command retrieves hiscore data for a user and displays Last Man Standing score and rank.
+
+#### Syntax
+
+`!b lms <*username>`
+
+---
+
+### **`clues`**
+
+The `clues` command retrieves hiscore data for a user and displays clue scrolls.
+
+#### Syntax
+
+`!b [clues|clue|scrolls] <*username>`
 
 #### Example usage
 
 ```
-!b rsbuddy rune plate
+!b clues bluetrane
 ```
 
-Returns
-
-```
-https://rsbuddy.com/exchange?search=rune+plate
-```
+[[screenshots/clues_light.png|width=450px]]
 
 ---
 
