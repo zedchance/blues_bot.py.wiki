@@ -6,6 +6,8 @@ Command | Description
 [`wiki`](#wiki) | Links to wiki page for a search
 [`price`](#price) | Responds with information about an item from the Grand Exchange 
 [`rsbuddy`](#rsbuddy) | Links to the RSBuddy page of a search
+[`news`](#news) | Displays latest news from OSRS site
+[`monster`](#monster) | Displays monster info
 
 [[screenshots/links_light.png|width=550px]]
 
