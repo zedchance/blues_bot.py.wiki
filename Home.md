@@ -1,5 +1,3 @@
-# !blue
-
 Welcome to the **!blue** wiki!
 
 !blue is a Discord bot for pulling _Old School Runescape_ hiscores, generating useful links, and common calculators. The bot is written in Python using the [discord.py](https://github.com/Rapptz/discord.py) library. Use the links below to learn more about the bot.
