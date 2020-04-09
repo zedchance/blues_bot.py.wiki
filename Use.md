@@ -346,7 +346,7 @@ _screenshot_
 
 ### **`price`**
 
-The `price` command retrieves information from the Grand Exchange website
+The `price` command retrieves information from the Grand Exchange website. This information includes the current price, price trend, and change over last 30/90/180 days. The last 180 days of price data is graphed. The footer includes high alch price, buy limit, and whether or not the item is members.
 
 #### Syntax
 
