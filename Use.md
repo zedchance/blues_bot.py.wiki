@@ -33,7 +33,7 @@ Each command starts with `!blue` or `!b`. Summon a list of the bots commands by 
 ## Help
 
 **`!b help`. The help command shows a list of all available commands.**
-<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/help_light.png" width="500">
+<img src="https://github.com/zedchance/blues_bot.py/raw/master/screenshots/help_light.png" width="500">  
 You can call `!b help` with a command name after to show information on how to use each command. The important information from this command is the syntax of other commands. This also shows any alias a command might have. You can choose any name inside square brackets `[]`, and must add options in angle brackets `<>`. (The asterisk `*` indicates that you can have multiples words for the parameter. This is only shown on username to handle usernames with spaces.)  
 
 ### Example usage
