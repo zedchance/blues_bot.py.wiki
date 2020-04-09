@@ -419,7 +419,7 @@ Scores | [`bounty`](#bounty) | shows bounty hunter score and rank
 | | [`lms`](#lms) | shows LMS scores and rank
 | | [`clues`](#clues) | shows clue scrolls for a user
 
-[[screenshots/scores_light.png"|width=350px]]
+[[screenshots/scores_light.png|width=350px]]
 
 ---
 
