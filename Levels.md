@@ -1,12 +1,12 @@
 The levels command are where you'll find the ability to lookup/display a user's level. This may be because you just leveled up and want to show off to your server, or because you're wanting to lookup someone else's level. Use `!b help levels` to see all level commands
 
-Category | Command | Description
---- | --- | ---
-Levels | [`lvl`](#lvl) | shows all available level lookup commands
-| | [`combat`](#combat) | shows combat level
-| | [`kc`](#kc) | shows boss kill counts
-| | [`99s`](#99s) | shows level 99s
-| | [`xp`](#xp) | shows weekly activity
+Command | Description
+--- | ---
+[`lvl`](#lvl) | shows all available level lookup commands
+[`combat`](#combat) | shows combat level
+[`kc`](#kc) | shows boss kill counts
+[`99s`](#99s) | shows level 99s
+[`xp`](#xp) | shows weekly activity
 
 ---
 
