@@ -55,7 +55,7 @@ You can call `!b help` with a command name after to show information on how to u
 _screenshot needed_
 
 ## Links
-The bot can return useful URLs for an easy way to share/lookup a link. `!b help links` shows a list of available commands.  
+The bot can return useful URLs for an easy way to share/lookup a link. Some commands like `price` and `wiki` return more information than just a URL. These can be easily used to share information in your server. `!b help links` shows a list of available commands.  
 
 Category | Command | Description
 --- | --- | ---
@@ -186,7 +186,7 @@ _screenshot needed_
 
 ## Levels
 
-Use `!b help levels` to see all level commands
+The levels command are where you'll find the ability to lookup/display a user's level. This may be because you just leveled up and want to show off to your server, or because you're wanting to lookup someone else's level. Use `!b help levels` to see all level commands
 
 Category | Command | Description
 --- | --- | ---
@@ -206,7 +206,7 @@ The `lvl` command shows all the level related commands. This is simply a helper 
 
 #### Example usage
 
-After you find the right level you want to look up, you can call the command like so:
+After you find the right level you want to look up, say attack, you can use it like so:
 
 ```
 !b attack bluetrane
@@ -289,7 +289,7 @@ The `xp` command shows weekly activity for a user. This command retrieves both h
 ---
 
 ## Calculators
-`!b help calculators` can be used to see all available calculators with short descriptions.
+The bot contains some common helper calculators. These are mainly calculators that have been added because I myself needed them at the time. Most of them pull hiscore data and then use commmon calculations to display results. `!b help calculators` can be used to see all available calculators with short descriptions.
 
 Category | Command | Description
 --- | --- | ---
@@ -411,7 +411,7 @@ _screenshot needed_
 ---
 
 ## Scores
-`!b help scores` shows a list of the commands available  
+The scores commands flush out the rest of the hiscore lookup commands. These are separated from the level commands because they don't have to do with a user's certain levels. These are the "other" things in your hiscore such as clue scrolls and LMS/Bounty Hunter score and rank. `!b help scores` shows a list of the commands available  
 
 Category | Command | Description
 --- | --- | ---
