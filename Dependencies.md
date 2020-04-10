@@ -1,4 +1,6 @@
-If you're getting the bot working on your own machine you'll need to make sure you have all the dependencies installed. If you're using `pipenv` you can run this command:
+If you're getting the bot working on your own machine you'll need to make sure you have all the dependencies installed. 
+
+If you're using `pipenv` you can run this command:
 
 ```
 pipenv install
