@@ -42,6 +42,14 @@ The `combat` command retrieves hiscore data for a user then calculates their com
 
 `!b [combat|cmb] <*username>`
 
+#### Example usage
+
+```
+!b combat zezima
+```
+
+[[screenshots/combat_light.png|width=150px]]
+
 ---
 
 ### **`kc`**
