@@ -4,6 +4,12 @@ If you're getting the bot working on your own machine you'll need to make sure y
 pipenv install
 ```
 
+After that you can start the bot by running:
+
+```
+pipenv run python main.py
+```
+
 Otherwise, make sure you have all of the following dependencies installed in your Python installation.
 
 Python Library | Description
