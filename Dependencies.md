@@ -1,3 +1,11 @@
+If you're getting the bot working on your own machine you'll need to make sure you have all the dependencies installed. If you're using `pipenv` you can run this command:
+
+```
+pipenv install
+```
+
+Otherwise, make sure you have all of the following dependencies installed in your Python installation.
+
 Python Library | Description
 --- | ---
 [discord.py](https://discordpy.readthedocs.io/en/latest/) | Discord bot API
