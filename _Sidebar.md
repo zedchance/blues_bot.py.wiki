@@ -9,7 +9,7 @@
   * [Scores](https://github.com/zedchance/blues_bot.py/wiki/Scores)
 * [Dependencies](https://github.com/zedchance/blues_bot.py/wiki/Dependencies)
 * [Issues/bugs](https://github.com/zedchance/blues_bot.py/issues)
-* [Contributing](#contributing)
+* [Contributing](https://github.com/zedchance/blues_bot.py/blob/master/CONTRIBUTING.md)
 * [License](https://github.com/zedchance/blues_bot.py/blob/master/LICENSE)
 
 [[screenshots/b.png]]
