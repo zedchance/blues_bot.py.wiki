@@ -95,7 +95,7 @@ https://rsbuddy.com/exchange?search=rune+plate
 
 ### **`news`**
 
-The `news` command pulls the latest story from the _Old School Runescape_ news page. It displays a paragraph or two of the latest story, along with a link to read more and an image (if available). It also shows small blurbs of the prior 3 stories to that along with their category.
+The `news` command pulls the latest story from the _Old School Runescape_ news page. It displays a paragraph or two of the latest story, along with a link to read more and an image (if available). It also shows small blurbs of the prior 3 stories along with their category.
 
 #### Syntax
 
