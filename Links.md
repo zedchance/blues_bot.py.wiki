@@ -46,10 +46,10 @@ The `wiki` command returns a short description of an item along with an image if
 #### Example usage
 
 ```
-!b wiki call
+!b wiki yew longbow
 ```
 
-_screenshot needed_
+[[screenshots/wiki_light.png|width=300px]]
 
 ---
 
