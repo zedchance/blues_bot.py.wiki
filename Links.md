@@ -107,7 +107,7 @@ The `news` command pulls the latest story from the _Old School Runescape_ news p
 !b news
 ```
 
-_screenshot needed_
+[[screenshots/news_light.png|width=500px]]
 
 ---
 
