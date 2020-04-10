@@ -60,10 +60,10 @@ The `zeah` command retrieves hiscore data for a user and displays relevent Zeah 
 #### Example usage
 
 ```
-!b zeah call
+!b zeah I got buddd
 ```
 
-_screenshot needed_
+[[screenshots/zeah_light.png|width=400px]]
 
 ---
 
