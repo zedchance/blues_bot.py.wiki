@@ -49,7 +49,7 @@ The `wiki` command returns a short description of an item along with an image if
 !b wiki yew longbow
 ```
 
-[[screenshots/wiki_light.png|width=300px]]
+[[screenshots/wiki_light.png|width=400px]]
 
 ---
 
