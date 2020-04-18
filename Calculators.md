@@ -99,7 +99,7 @@ The `wintertodt` command retrieves hiscore information for a user and displays r
 !b wt bluetrane
 ```
 
-[[screenshots/wt_light.png|width=300px]]
+[[screenshots/wt_light.png|width=400px]]
 
 ---
 
