@@ -24,7 +24,7 @@ The `tasks` command shows rough Slayer calculations based on your current Slayer
 #### Example usage
 
 ```
-!b tasks call
+!b tasks 300 I got buddd
 ```
 
 [[screenshots/tasks_light.png|width=400px]]
