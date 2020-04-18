@@ -1,4 +1,6 @@
-If you're getting the bot working on your own machine you'll need to make sure you have all the dependencies installed. If you're using `pipenv` you can run this command:
+If you're [getting the bot working on your own machine](https://github.com/zedchance/blues_bot.py/blob/master/CONTRIBUTING.md#getting-the-bot-to-work-on-your-own-machine) you'll need to make sure you have all the dependencies installed. 
+
+If you're using `pipenv` you can run this command:
 
 ```
 pipenv install
@@ -21,7 +23,11 @@ Python Library | Description
 [OSRSBox](https://www.osrsbox.com/) | OSRS item and monster API
 [asyncio](https://docs.python.org/3/library/asyncio.html) | Asynchronous I/O
 
-The following are submodules and should clone automatically.
+The following are submodules and should clone automatically if you add the `--recurse-submodules` flag to the clone command.
+
+```
+git clone --recurse-submodules https://github.com/zedchance/blues_bot.py.git
+```
 
 Submodule | Description
 --- | ---

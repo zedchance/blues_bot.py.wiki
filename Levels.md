@@ -24,7 +24,7 @@ After you find the right level you want to look up, say attack, you can use it l
 !b attack bluetrane
 ```
 
-[[screenshots/att_command_light.png|width=250px]]
+[[screenshots/att_command_light.png|width=300px]]
 
 ```
 !b total zezima
