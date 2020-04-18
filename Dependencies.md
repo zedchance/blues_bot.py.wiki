@@ -23,7 +23,11 @@ Python Library | Description
 [OSRSBox](https://www.osrsbox.com/) | OSRS item and monster API
 [asyncio](https://docs.python.org/3/library/asyncio.html) | Asynchronous I/O
 
-The following are submodules and should clone automatically.
+The following are submodules and should clone automatically if you add the `--recurse-submodules` flag to the clone command.
+
+```
+git clone --recurse-submodules https://github.com/zedchance/blues_bot.py.git
+```
 
 Submodule | Description
 --- | ---
