@@ -99,7 +99,7 @@ The `wintertodt` command retrieves hiscore information for a user and displays r
 !b wt bluetrane
 ```
 
-_screenshot needed_
+[[screenshots/wt_light.png|width=300px]]
 
 ---
 
@@ -117,6 +117,6 @@ The `alch` command retrieves hiscore information for a user and displays releven
 !b alch bluetrane
 ```
 
-_screenshot needed_
+[[screenshots/alch_light.png|width=300px]]
 
 ---
