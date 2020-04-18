@@ -27,7 +27,7 @@ The `tasks` command shows rough Slayer calculations based on your current Slayer
 !b tasks call
 ```
 
-_screenshot needed_
+[[screenshots/tasks_light.png|width=400px]]
 
 ---
 
