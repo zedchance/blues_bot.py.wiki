@@ -50,6 +50,6 @@ You can call `!b help` with a command name after to show information on how to u
 !b help tasks
 ```
 
-_screenshot needed_
+[[screenshots/help_tasks_light.png|width=400px]]
 
 ---
