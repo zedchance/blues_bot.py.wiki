@@ -24,6 +24,8 @@ Python Library | Description
 [asyncio](https://docs.python.org/3/library/asyncio.html) | Asynchronous I/O
 [pytz](https://pythonhosted.org/pytz/) | Timezone definitions
 
+---
+
 The following are submodules and should clone automatically if you add the `--recurse-submodules` flag to the clone command.
 
 ```
