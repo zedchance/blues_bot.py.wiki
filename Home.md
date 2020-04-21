@@ -16,7 +16,13 @@ Welcome to the **!blue** wiki!
 ## Try the bot out  
 
 <a href="https://discord.gg/WUsZ5Hf">![Blue's Bots](https://img.shields.io/discord/532781992027357184?color=%237289DA&label=Blue%27s%20Bots&logo=discord&logoColor=white)</a>  
-You can test the bot [in my server](https://discord.gg/WUsZ5Hf). Make sure to check out the [**how to use**](https://github.com/zedchance/blues_bot.py/wiki/Use) page. Feel free to leave suggestions in the `#suggestions` channel! You can report any issues you have with the bot [on the issue page](https://github.com/zedchance/blues_bot.py/issues).  
+You can test the bot [in my server](https://discord.gg/WUsZ5Hf). Make sure to check out the [**how to use**](https://github.com/zedchance/blues_bot.py/wiki/Use) page. Feel free to leave suggestions in the `#suggestions` channel! You can report any issues you have with the bot [on the issue page](https://github.com/zedchance/blues_bot.py/issues).
+
+## Get the bot in your own server
+
+Use the invite link from the widget below to invite the bot to your own server.
+
+<a href="https://top.gg/bot/532782540897910784"><img src="https://top.gg/api/widget/532782540897910784.svg"></a>
 
 ## Contributing
 
