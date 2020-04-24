@@ -53,3 +53,11 @@ You can call `!b help` with a command name after to show information on how to u
 [[screenshots/help_tasks_light.png|width=400px]]
 
 ---
+
+## Other commands
+
+Command | Description
+--- | ---
+`version` | Shows bot version information
+`bug` | Links to the issue page
+`vote` or `invite` | Links to vote or invite the bot 
