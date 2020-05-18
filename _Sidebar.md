@@ -1,6 +1,7 @@
 # !blue wiki
 
 * [Home](https://github.com/zedchance/blues_bot.py/wiki)
+* [Invite to your own server](https://github.com/zedchance/blues_bot.py/wiki#get-the-bot-in-your-own-server)
 * [How to use](https://github.com/zedchance/blues_bot.py/wiki/Use)
 * [**Commands**](https://github.com/zedchance/blues_bot.py/wiki/Use#commands)
   * [Links](https://github.com/zedchance/blues_bot.py/wiki/Links)
