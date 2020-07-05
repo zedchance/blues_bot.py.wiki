@@ -23,6 +23,7 @@ Python Library | Description
 [OSRSBox](https://www.osrsbox.com/) | OSRS item and monster API
 [asyncio](https://docs.python.org/3/library/asyncio.html) | Asynchronous I/O
 [pytz](https://pythonhosted.org/pytz/) | Timezone definitions
+[tabulate](https://pypi.org/project/tabulate/) | Nicely formatted tables
 
 ---
 
