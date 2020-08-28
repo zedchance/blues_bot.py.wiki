@@ -92,9 +92,15 @@ The `99s` command retrieves hiscore data and displays all of a user's level 99s 
 
 The `xp` command shows weekly activity for a user. This command retrieves both hiscore data and XP tracking data from Crystal Math Labs to display weekly activity. This includes overall level/XP gain, top 5 skills trained, and recent boss kills.
 
+Use the `mxp` alias to see monthly activity.
+
+Use the `yxp` alias to see yearly activity.
+
+XP is only updated when using the `xp` alias.
+
 #### Syntax
 
-`!b [xp|tracker|gains] <*username>`
+`!b [xp|mxp|yxp] <*username> `
 
 #### Example usage
 
