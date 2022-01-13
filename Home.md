@@ -6,9 +6,6 @@ Welcome to the **!blue** wiki!
 <a href="https://top.gg/bot/532782540897910784">
     <img src="https://top.gg/api/widget/status/532782540897910784.svg?noavatar=true" alt="!blue" />
 </a>
-<a href="https://top.gg/bot/532782540897910784">
-    <img src="https://top.gg/api/widget/servers/532782540897910784.svg?noavatar=true" alt="!blue" />
-</a>
 
 * [Try the bot out](#try-the-bot-out)
 * [**How to use**](https://github.com/zedchance/blues_bot.py/wiki/Use)
