@@ -27,9 +27,7 @@ You can test the bot [in my server](https://discord.gg/WUsZ5Hf). Make sure to ch
 
 ## Get the bot in your own server
 
-Use the invite link from the widget below to invite the bot to your own server.
-
-<a href="https://top.gg/bot/532782540897910784"><img src="https://top.gg/api/widget/532782540897910784.svg"></a>
+[Invite the bot to your own server!](https://discord.com/api/oauth2/authorize?client_id=532782540897910784&permissions=51200&redirect_uri=https%3A%2F%2Fgithub.com%2Fzedchance%2Fblues_bot.py%2Fwiki%2FUse&scope=bot)
 
 ## Contributing
 
